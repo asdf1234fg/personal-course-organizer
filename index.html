@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Course Organizer — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo / Brand -->
+      <a href="index.html" class="brand">
+        <span class="brand-icon">📚</span>
+        CourseOrg
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navigation links -->
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="courses.html" class="nav-link">My Courses</a>
+        <a href="add-course.html" class="nav-link">Add Course</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="badge">Your Academic Hub</span>
+          <h1 class="hero-title">Organize Your<br /><em>Learning Journey</em></h1>
+          <p class="hero-desc">
+            Personal Course Organizer helps students keep track of every course,
+            instructor, and credit hour — all in one clean, distraction-free space.
+          </p>
+          <div class="hero-cta">
+            <a href="courses.html" class="btn btn-primary">View My Courses</a>
+            <a href="add-course.html" class="btn btn-outline">+ Add a Course</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="card-stack">
+            <div class="mini-card">📖 Mathematics 301</div>
+            <div class="mini-card">🧬 Biology 210</div>
+            <div class="mini-card">💻 CS 445</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features section -->
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Why CourseOrg?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🗂️</div>
+            <h3>Stay Organized</h3>
+            <p>Store all your course info — names, instructors, credit hours — in one tidy table.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">✍️</div>
+            <h3>Easy Entry</h3>
+            <p>Add new courses in seconds using our clean, intuitive form. No friction.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Any Device</h3>
+            <p>Fully responsive design that looks sharp on desktop, tablet, and mobile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">📚 CourseOrg</p>
+      <p class="footer-copy">&copy; 2026 Personal Course Organizer. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

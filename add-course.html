@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Course Organizer — Add Course</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">📚</span>
+        CourseOrg
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">My Courses</a>
+        <a href="add-course.html" class="nav-link active">Add Course</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">New Entry</span>
+        <h1 class="page-title">Add a Course</h1>
+        <p class="page-desc">Fill in the details below to register a new course.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="container form-container">
+
+        <!-- Add Course Form -->
+        <div class="form-card">
+          <form class="course-form" id="addCourseForm" novalidate>
+
+            <!-- Course Name -->
+            <div class="form-group">
+              <label for="courseName">Course Name <span class="required">*</span></label>
+              <input
+                type="text"
+                id="courseName"
+                name="courseName"
+                placeholder="e.g. Data Structures &amp; Algorithms"
+                required
+              />
+            </div>
+
+            <!-- Instructor -->
+            <div class="form-group">
+              <label for="instructor">Instructor <span class="required">*</span></label>
+              <input
+                type="text"
+                id="instructor"
+                name="instructor"
+                placeholder="e.g. Dr. Sarah Mitchell"
+                required
+              />
+            </div>
+
+            <!-- Credit Hours -->
+            <div class="form-group">
+              <label for="creditHours">Credit Hours <span class="required">*</span></label>
+              <select id="creditHours" name="creditHours" required>
+                <option value="" disabled selected>Select credit hours</option>
+                <option value="1">1 Hour</option>
+                <option value="2">2 Hours</option>
+                <option value="3">3 Hours</option>
+                <option value="4">4 Hours</option>
+                <option value="5">5 Hours</option>
+              </select>
+            </div>
+
+            <!-- Notes -->
+            <div class="form-group">
+              <label for="notes">Notes</label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="4"
+                placeholder="Any important details, exam dates, lab sessions…"
+              ></textarea>
+            </div>
+
+            <!-- Submit -->
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                ✓ Add Course
+              </button>
+              <a href="courses.html" class="btn btn-outline btn-full">← Back to My Courses</a>
+            </div>
+
+          </form>
+
+          <!-- Success message (hidden by default) -->
+          <div class="success-msg" id="successMsg" hidden>
+            <span class="success-icon">🎉</span>
+            <h3>Course Added!</h3>
+            <p>Your course has been recorded. Head to <a href="courses.html">My Courses</a> to see it.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">📚 CourseOrg</p>
+      <p class="footer-copy">&copy; 2026 Personal Course Organizer. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>
+    /* ── Add Course form: simple validation + success state ── */
+    const form = document.getElementById('addCourseForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      /* Show success state */
+      form.hidden = true;
+      successMsg.hidden = false;
+    });
+  </script>
+</body>
+</html>

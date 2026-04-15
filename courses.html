@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Course Organizer — My Courses</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">📚</span>
+        CourseOrg
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link active">My Courses</a>
+        <a href="add-course.html" class="nav-link">Add Course</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">Semester Overview</span>
+        <h1 class="page-title">My Courses</h1>
+        <p class="page-desc">All your enrolled courses at a glance.</p>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <div class="container">
+
+        <!-- Summary stats -->
+        <div class="stats-row">
+          <div class="stat-chip">
+            <strong>5</strong> Courses
+          </div>
+          <div class="stat-chip">
+            <strong>16</strong> Credit Hours
+          </div>
+          <div class="stat-chip">
+            <strong>Spring 2026</strong>
+          </div>
+        </div>
+
+        <!-- Courses table (scrollable on mobile) -->
+        <div class="table-wrapper">
+          <table class="courses-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Course Name</th>
+                <th>Instructor</th>
+                <th>Credit Hours</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Row 1 -->
+              <tr>
+                <td class="row-num">01</td>
+                <td>
+                  <span class="course-tag tag-blue">CS</span>
+                  Data Structures &amp; Algorithms
+                </td>
+                <td>Dr. Sarah Mitchell</td>
+                <td><span class="credit-badge">3 hrs</span></td>
+                <td>Midterm on Week 8</td>
+              </tr>
+              <!-- Row 2 -->
+              <tr>
+                <td class="row-num">02</td>
+                <td>
+                  <span class="course-tag tag-green">MATH</span>
+                  Linear Algebra
+                </td>
+                <td>Prof. James Al-Rashid</td>
+                <td><span class="credit-badge">3 hrs</span></td>
+                <td>Weekly problem sets due Sunday</td>
+              </tr>
+              <!-- Row 3 -->
+              <tr>
+                <td class="row-num">03</td>
+                <td>
+                  <span class="course-tag tag-purple">BIO</span>
+                  Molecular Biology
+                </td>
+                <td>Dr. Nora Chen</td>
+                <td><span class="credit-badge">4 hrs</span></td>
+                <td>Lab sessions every Wednesday</td>
+              </tr>
+              <!-- Row 4 -->
+              <tr>
+                <td class="row-num">04</td>
+                <td>
+                  <span class="course-tag tag-orange">ENG</span>
+                  Technical Writing
+                </td>
+                <td>Dr. Liam Okafor</td>
+                <td><span class="credit-badge">3 hrs</span></td>
+                <td>Final report due end of semester</td>
+              </tr>
+              <!-- Row 5 -->
+              <tr>
+                <td class="row-num">05</td>
+                <td>
+                  <span class="course-tag tag-red">PHYS</span>
+                  Classical Mechanics
+                </td>
+                <td>Prof. Aida Yıldız</td>
+                <td><span class="credit-badge">3 hrs</span></td>
+                <td>Two quizzes, one final exam</td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- /table-wrapper -->
+
+        <div class="table-footer">
+          <a href="add-course.html" class="btn btn-primary">+ Add Another Course</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">📚 CourseOrg</p>
+      <p class="footer-copy">&copy; 2026 Personal Course Organizer. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
